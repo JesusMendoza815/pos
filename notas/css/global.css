@@ -1,0 +1,10 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0px;
+}
+
+main {
+  padding: 3rem;
+  display: flex;
+  justify-content: space-around;
+}

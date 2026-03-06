@@ -1,0 +1,14 @@
+{
+  "service": "ServicioParImpar",
+  "description": "Determina si un numero es Par o Impar",
+  "endpoint": "service.php",
+  "method": "POST",
+  "request": {
+    "numero": "int"
+  },
+  "response": {
+    "numero": "int",
+    "respuesta": "string",
+    "timestamp": "datetime"
+  }
+}
